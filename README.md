@@ -84,7 +84,7 @@ conda activate lerobot
 unset HF_TOKEN                           # use the account with Cosmos access (see 1.3)
 export HF_ORG=autorobo
 export DATASET=vials_all_v1              # or vials_real_v1 / vials_sim_v1
-export TEAM=t1                           # your team: t1 ... t5
+export TEAM=t5                           # t5
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 export RUN=groot_lora_rel_r64_100k_${DATASET}_${TEAM}
 
